@@ -1617,6 +1617,8 @@ void WorldSession::InitializeSessionCallback(CharacterDatabaseQueryHolder const&
     }
 }
 
+// HandleAraxiaRpcOpcode is defined in AraxiaRpcDispatch.cpp
+
 void WorldSession::HandleTC9PrepareForRedirect(WorldPacket& /*recvData*/)
 {
     if (!sToCloud9Sidecar->ClusterModeEnabled())
