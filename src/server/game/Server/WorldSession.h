@@ -714,6 +714,9 @@ public:                                                 // opcodes handlers
 
     void HandleTC9PrepareForRedirect(WorldPacket& recvData);
 
+    // Araxia custom RPC (dispatches to mod-araxia-rpc via AraxiaRpc_SetHandler)
+    void HandleAraxiaRpcOpcode(WorldPacket& recvData);
+
     // played time
     void HandlePlayedTime(WorldPackets::Character::PlayedTimeClient& packet);
 
